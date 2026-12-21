@@ -21,7 +21,7 @@
   "bugs": {
     "url": "https://github.com/AlPeFe/ozure/issues"
   },
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "author": "Alex P\u00e9rez Fern\u00e1ndez",
   "bin": {
     "ozure": "bin/ozure.js"

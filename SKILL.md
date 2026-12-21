@@ -1,7 +1,7 @@
 ---
 name: ozure
 description: Read, edit and install Fujifilm Custom Recipes (C1-C7) on the camera over USB PTP. Use when the user wants to connect a Fujifilm body (X100V/VI, X-T*, X-Pro, X-S, GFX), see which recipes the camera has, change a film simulation / grain / white balance shift / tone curve, apply a recipe from a catalog to a slot, or back up and restore all seven slots. También cuando pide "conecta con mi cámara Fuji", "qué recetas tengo cargadas", "ponme esta receta en C3" o "hazme una copia de seguridad de las recetas".
-license: MIT
+license: LicenseRef-MITNC-1.0
 metadata:
   requires:
     bins: ["python3"]

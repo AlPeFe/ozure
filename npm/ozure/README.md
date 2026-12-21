@@ -28,4 +28,4 @@ already have the Python package, it falls back to `python -m ozure`.
 Docs, schema, protocol notes and the agent skill:
 [github.com/AlPeFe/ozure](https://github.com/AlPeFe/ozure).
 
-MIT.
+MITNC-1.0.

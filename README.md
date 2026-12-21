@@ -14,7 +14,7 @@
   <a href="https://www.npmjs.com/package/@alpefe/ozure"><img alt="npm" src="https://img.shields.io/npm/v/@alpefe/ozure?color=c86a88&label=npm"></a>
   <img alt="tests" src="https://img.shields.io/badge/tests-49%20passing-c86a88">
   <img alt="python" src="https://img.shields.io/badge/python-3.10%2B-2c2f38">
-  <img alt="license" src="https://img.shields.io/badge/license-MIT-f2a3b6">
+  <img alt="license" src="https://img.shields.io/badge/license-MITNC--1.0-f2a3b6">
 </p>
 
 <p align="center">
@@ -204,4 +204,4 @@ The protocol layer is a Python mirror of
 operations, same property block, same write order — the two are kept in sync by
 [`docs/protocol.md`](docs/protocol.md).
 
-MIT licensed.
+[MITNC-1.0](LICENSE) licensed.
